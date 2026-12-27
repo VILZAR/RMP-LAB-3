@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Information</string>
+    <string name="full_name">Илья Разин</string>
+    <string name="student_group">Студент группы ПИз-241</string>
+    <string name="phone">+7 (000) 000-00-00</string>
+    <string name="username">\@student_example</string>
+    <string name="email">student@example.com</string>
+</resources>
